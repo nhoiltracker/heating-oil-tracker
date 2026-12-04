@@ -1,17 +1,17 @@
 {
-  "updated_date": "2026-12-03",
-  "updated_timestamp": "2026-12-03 07:03 AM ET",
+  "updated_date": "2026-12-04",
+  "updated_timestamp": "2026-12-04 07:01 AM ET",
   "region": "Southern NH, Rockingham & Hillsborough Counties, NH Seacoast & Merrimack Valley",
   "primary_town": "Danville, NH (03819)",
   "summary": {
-    "lowest_oil_price": 4.8,
-    "average_oil_price": 5.462,
+    "lowest_oil_price": 4.64,
+    "average_oil_price": 5.446,
     "highest_oil_price": 5.899,
-    "spread_per_gal": 1.099,
-    "lowest_150_gal_cost": 720.0,
-    "average_150_gal_cost": 819.3,
+    "spread_per_gal": 1.259,
+    "lowest_150_gal_cost": 696.0,
+    "average_150_gal_cost": 816.9,
     "highest_150_gal_cost": 884.85,
-    "spread_150_gal_savings": 164.85,
+    "spread_150_gal_savings": 188.85,
     "nh_eia_oil_benchmark": 6.03,
     "nh_doe_oil_benchmark": 6.0,
     "ne_regional_oil_benchmark": 6.11,
@@ -33,14 +33,14 @@
       "county": "Rockingham County",
       "dealer_count": 12,
       "priced_dealer_count": 9,
-      "lowest_price": 4.8,
-      "average_price": 5.409,
+      "lowest_price": 4.64,
+      "average_price": 5.392,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 811.35,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
-      "cheapest_dealer": "Broco Energy"
+      "cost_150_low": 696.0,
+      "cost_150_avg": 808.8,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
+      "cheapest_dealer": "Flagship Fuel Co."
     },
     {
       "slug": "hampstead-nh",
@@ -67,14 +67,14 @@
       "county": "Rockingham County",
       "dealer_count": 15,
       "priced_dealer_count": 12,
-      "lowest_price": 4.8,
-      "average_price": 5.384,
+      "lowest_price": 4.64,
+      "average_price": 5.358,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 807.6,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
-      "cheapest_dealer": "Broco Energy"
+      "cost_150_low": 696.0,
+      "cost_150_avg": 803.7,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
+      "cheapest_dealer": "Flagship Fuel Co."
     },
     {
       "slug": "sandown-nh",
@@ -271,13 +271,13 @@
       "county": "Rockingham County",
       "dealer_count": 10,
       "priced_dealer_count": 9,
-      "lowest_price": 4.8,
-      "average_price": 5.391,
+      "lowest_price": 4.64,
+      "average_price": 5.356,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 808.65,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
+      "cost_150_low": 696.0,
+      "cost_150_avg": 803.4,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
       "cheapest_dealer": "Flagship Fuel Co."
     },
     {
@@ -288,13 +288,13 @@
       "county": "Rockingham County",
       "dealer_count": 11,
       "priced_dealer_count": 10,
-      "lowest_price": 4.8,
-      "average_price": 5.351,
+      "lowest_price": 4.64,
+      "average_price": 5.321,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 802.65,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
+      "cost_150_low": 696.0,
+      "cost_150_avg": 798.15,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
       "cheapest_dealer": "Flagship Fuel Co."
     },
     {
@@ -305,14 +305,14 @@
       "county": "Rockingham County",
       "dealer_count": 14,
       "priced_dealer_count": 12,
-      "lowest_price": 4.8,
-      "average_price": 5.399,
+      "lowest_price": 4.64,
+      "average_price": 5.374,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 809.85,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
-      "cheapest_dealer": "Broco Energy"
+      "cost_150_low": 696.0,
+      "cost_150_avg": 806.1,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
+      "cheapest_dealer": "Flagship Fuel Co."
     },
     {
       "slug": "chester-nh",
@@ -339,13 +339,13 @@
       "county": "Rockingham County",
       "dealer_count": 10,
       "priced_dealer_count": 9,
-      "lowest_price": 4.8,
-      "average_price": 5.391,
+      "lowest_price": 4.64,
+      "average_price": 5.356,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 808.65,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
+      "cost_150_low": 696.0,
+      "cost_150_avg": 803.4,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
       "cheapest_dealer": "Flagship Fuel Co."
     },
     {
@@ -356,14 +356,14 @@
       "county": "Rockingham County",
       "dealer_count": 11,
       "priced_dealer_count": 10,
-      "lowest_price": 4.8,
-      "average_price": 5.332,
+      "lowest_price": 4.64,
+      "average_price": 5.301,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 799.8,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
-      "cheapest_dealer": "Broco Energy"
+      "cost_150_low": 696.0,
+      "cost_150_avg": 795.15,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
+      "cheapest_dealer": "Flagship Fuel Co."
     },
     {
       "slug": "seabrook-nh",
@@ -373,14 +373,14 @@
       "county": "Rockingham County",
       "dealer_count": 12,
       "priced_dealer_count": 10,
-      "lowest_price": 4.8,
-      "average_price": 5.332,
+      "lowest_price": 4.64,
+      "average_price": 5.301,
       "highest_price": 5.899,
-      "cost_150_low": 720.0,
-      "cost_150_avg": 799.8,
-      "savings_150_vs_high": 164.85,
-      "savings_150_vs_state": 184.5,
-      "cheapest_dealer": "Broco Energy"
+      "cost_150_low": 696.0,
+      "cost_150_avg": 795.15,
+      "savings_150_vs_high": 188.85,
+      "savings_150_vs_state": 208.5,
+      "cheapest_dealer": "Flagship Fuel Co."
     },
     {
       "slug": "haverhill-ma",
@@ -402,6 +402,69 @@
   ],
   "dealers": [
     {
+      "id": "flagship-fuel",
+      "name": "Flagship Fuel Co.",
+      "hq_town": "Greenland",
+      "hq_state": "NH",
+      "price_per_gal": 4.64,
+      "credit_price_per_gal": 5.57,
+      "propane_price_per_gal": null,
+      "min_gallons": 150,
+      "phone": "(603) 988-0555",
+      "email": "team@flagshipfuelco.com",
+      "website": "https://flagshipfuelco.com",
+      "fuels": [
+        "Heating Oil",
+        "Diesel"
+      ],
+      "payment_terms": "Cash, Check, Credit/Debit Card",
+      "notes": "Fast online ordering serving Portsmouth, Hampton, Seabrook, Exeter, Kingston, and Epping.",
+      "verified_source": "GetHomeHeat & flagshipfuelco.com",
+      "last_checked": "2026-12-04",
+      "featured": false,
+      "towns_served": [
+        "Kingston",
+        "Epping",
+        "Exeter",
+        "Danville",
+        "Raymond",
+        "Portsmouth",
+        "Hampton",
+        "Seabrook"
+      ]
+    },
+    {
+      "id": "discount-energy",
+      "name": "Discount Energy",
+      "hq_town": "Rochester",
+      "hq_state": "NH",
+      "price_per_gal": 4.75,
+      "credit_price_per_gal": 5.79,
+      "propane_price_per_gal": null,
+      "min_gallons": 100,
+      "phone": "(603) 335-3007",
+      "email": null,
+      "website": "https://www.discountenergy.org",
+      "fuels": [
+        "Heating Oil",
+        "Kerosene"
+      ],
+      "payment_terms": "Credit Card, Debit Card, Check",
+      "notes": "100-gallon minimum order serving Kingston, Epping, Raymond, Exeter, and the NH Seacoast.",
+      "verified_source": "GetHomeHeat & discountenergy.org",
+      "last_checked": "2026-12-04",
+      "featured": false,
+      "towns_served": [
+        "Kingston",
+        "Epping",
+        "Raymond",
+        "Exeter",
+        "Portsmouth",
+        "Hampton",
+        "Seabrook"
+      ]
+    },
+    {
       "id": "broco-energy",
       "name": "Broco Energy",
       "hq_town": "Hampstead",
@@ -421,7 +484,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Veteran-owned supplier with Hampstead NH & Haverhill MA terminals ($5.85\u2013$5.949/gal).",
       "verified_source": "GetHomeHeat ($5.85) & OilAndElectric ($5.949)",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -444,38 +507,6 @@
       ]
     },
     {
-      "id": "flagship-fuel",
-      "name": "Flagship Fuel Co.",
-      "hq_town": "Greenland",
-      "hq_state": "NH",
-      "price_per_gal": 4.8,
-      "credit_price_per_gal": 5.57,
-      "propane_price_per_gal": null,
-      "min_gallons": 150,
-      "phone": "(603) 988-0555",
-      "email": "team@flagshipfuelco.com",
-      "website": "https://flagshipfuelco.com",
-      "fuels": [
-        "Heating Oil",
-        "Diesel"
-      ],
-      "payment_terms": "Cash, Check, Credit/Debit Card",
-      "notes": "Fast online ordering serving Portsmouth, Hampton, Seabrook, Exeter, Kingston, and Epping.",
-      "verified_source": "GetHomeHeat & flagshipfuelco.com",
-      "last_checked": "2026-12-03",
-      "featured": false,
-      "towns_served": [
-        "Kingston",
-        "Epping",
-        "Exeter",
-        "Danville",
-        "Raymond",
-        "Portsmouth",
-        "Hampton",
-        "Seabrook"
-      ]
-    },
-    {
       "id": "wicked-warm",
       "name": "Wicked Warm Discount Fuel",
       "hq_town": "Portsmouth",
@@ -493,7 +524,7 @@
       "payment_terms": "Online Order, Credit/Debit Card",
       "notes": "Discount online fuel ordering covering Portsmouth, Hampton, Seabrook, Exeter & Rockingham County.",
       "verified_source": "GetHomeHeat & wickedwarm.com",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Atkinson",
@@ -501,37 +532,6 @@
         "Exeter",
         "Kingston",
         "Epping",
-        "Portsmouth",
-        "Hampton",
-        "Seabrook"
-      ]
-    },
-    {
-      "id": "discount-energy",
-      "name": "Discount Energy",
-      "hq_town": "Rochester",
-      "hq_state": "NH",
-      "price_per_gal": 4.9,
-      "credit_price_per_gal": 5.79,
-      "propane_price_per_gal": null,
-      "min_gallons": 100,
-      "phone": "(603) 335-3007",
-      "email": null,
-      "website": "https://www.discountenergy.org",
-      "fuels": [
-        "Heating Oil",
-        "Kerosene"
-      ],
-      "payment_terms": "Credit Card, Debit Card, Check",
-      "notes": "100-gallon minimum order serving Kingston, Epping, Raymond, Exeter, and the NH Seacoast.",
-      "verified_source": "GetHomeHeat & discountenergy.org",
-      "last_checked": "2026-12-03",
-      "featured": false,
-      "towns_served": [
-        "Kingston",
-        "Epping",
-        "Raymond",
-        "Exeter",
         "Portsmouth",
         "Hampton",
         "Seabrook"
@@ -557,7 +557,7 @@
       "payment_terms": "Credit Card, Check (Senior Discount Available)",
       "notes": "Major Merrimack Valley, Seacoast & Southern NH oil and propane supplier serving all 22 local towns.",
       "verified_source": "GetHomeHeat & haffners.com",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -602,7 +602,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Serves Manchester, Pelham, and Western/Northern Rockingham County including Epping, Raymond, and Chester.",
       "verified_source": "GetHomeHeat & hebertfuel.com",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Epping",
@@ -630,7 +630,7 @@
       "payment_terms": "Cash, Check, C.O.D., Credit Card",
       "notes": "Discounted rate ($5.499/gal) applies to orders of 150+ gallons. Family-owned in Salem since 1972.",
       "verified_source": "Direct Website (bandhoil.com) & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -654,7 +654,7 @@
       "hq_state": "MA",
       "price_per_gal": 5.579,
       "credit_price_per_gal": 5.663,
-      "propane_price_per_gal": 3.249,
+      "propane_price_per_gal": 2.999,
       "min_gallons": 150,
       "phone": "(978) 256-0151",
       "email": "countyenergyproducts@gmail.com",
@@ -668,7 +668,7 @@
       "payment_terms": "Cash, Check, E-Check (+1.5% Credit Card)",
       "notes": "NH Heating Oil $5.579/gal; Heating Propane as low as $2.999/gal; $50 Oil / $100 Propane Referral Bonus.",
       "verified_source": "Direct Website (countyenergyproducts.com) & CheapHeatingOil",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Derry",
@@ -702,7 +702,7 @@
       "payment_terms": "Cash/Check ($5.599) or Credit Card ($5.699)",
       "notes": "Lowest verified 100-gallon minimum price directly serving Danville, Windham, Derry, Salem, Nashua & Manchester.",
       "verified_source": "Direct Website (fuelnrg.co), OilAndElectric & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": true,
       "towns_served": [
         "Danville",
@@ -742,7 +742,7 @@
       "payment_terms": "Cash or Credit Card (same price $5.69/gal)",
       "notes": "100-gallon minimum; same low rate for cash or card. Based at 39 Rockingham Rd, Londonderry.",
       "verified_source": "Direct Website (snhenergy.com), CheapHeatingOil & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -779,7 +779,7 @@
       "payment_terms": "Cash, Credit Card",
       "notes": "150-gallon minimum order; no night/weekend fees keeps daily C.O.D. rates low across Nashua & Southern NH.",
       "verified_source": "Direct Website (nashuafuel.com), OilAndElectric & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -816,7 +816,7 @@
       "payment_terms": "Cash on Delivery (-$0.02/gal) or Card when ordering",
       "notes": "100-149 gallon orders $5.70/gal; cash on delivery saves an extra $0.02/gal ($5.68/gal).",
       "verified_source": "CheapHeatingOil (Manchester/Derry NH)",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Derry",
@@ -848,7 +848,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Heating oil $5.749/gal cash ($5.899 retail); K-1 Kerosene $6.899/gal across Seacoast & Exeter.",
       "verified_source": "Direct Website (nibrocoil.com) & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Plaistow",
@@ -880,7 +880,7 @@
       "payment_terms": "Cash, Check, Card, Pre-Buy / Budget",
       "notes": "Full-service oil, K-1 kerosene & propane covering Portsmouth, Hampton, Exeter, Seacoast & Manchester routes.",
       "verified_source": "CheapHeatingOil & fieldingsoil.com",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Exeter",
@@ -911,7 +911,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Local since 2006; $5.799/gal premium heating oil across the NH Seacoast & Rockingham County.",
       "verified_source": "Direct Website (granitestateoil.com) & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Hampstead",
@@ -944,7 +944,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "$5.799/gal will-call or $5.699/gal with automatic delivery. Full-service Seacoast & Rockingham oil & propane.",
       "verified_source": "Direct Website (mackenziefuels.com) & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -984,7 +984,7 @@
       "payment_terms": "Cash, Check, Credit Card (Senior Discount Available)",
       "notes": "Posted cash price $5.799/gal (150-gallon minimum). Senior discount & 24hr service across Nashua, Hudson, Pelham & Windham.",
       "verified_source": "Direct Website (shattuckoil.com) & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Derry",
@@ -1013,7 +1013,7 @@
       "payment_terms": "Cash, Check, Credit/Debit Card",
       "notes": "100-gallon minimum order; 24-hour emergency burner & HVAC service across Manchester & Southern NH.",
       "verified_source": "OilAndElectric ($5.899) & GetHomeHeat ($5.90)",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Derry",
@@ -1046,7 +1046,7 @@
       "payment_terms": "Cash/Prompt Pay, Credit Card, Budget Plans",
       "notes": "Cash price of the day: Heating Oil $5.899/gal, Heating Propane $3.399/gal (>1,000 gal/yr), K-1 $7.099/gal.",
       "verified_source": "Direct Website (buxtonoil.com), OilAndElectric & GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -1091,7 +1091,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Hometown Plaistow oil dealer serving Danville, Plaistow, Hampstead, Kingston, Sandown, Atkinson, Windham & Pelham. Call for today's cash price.",
       "verified_source": "GetHomeHeat & leosfuelnh.com",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -1125,7 +1125,7 @@
       "payment_terms": "Auto-Delivery, Will-Call, Budget & Price Cap Plans",
       "notes": "Family-owned in Atkinson, NH (13 Hall Farm Rd) for 90+ years. Premier Southern NH propane & oil provider (call for daily C.O.D. oil quote; NH EIA propane benchmark $3.843/gal).",
       "verified_source": "palmergas.com & US EIA NH Propane Survey",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -1171,7 +1171,7 @@
       "payment_terms": "Cash, Check, Credit Card",
       "notes": "Local Haverhill oil & propane dealer delivering across border towns (Danville, Plaistow, Hampstead, Atkinson, Kingston, Salem, Windham, Seabrook).",
       "verified_source": "GetHomeHeat",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "featured": false,
       "towns_served": [
         "Danville",
@@ -1189,9 +1189,9 @@
   ],
   "danville_30d_history": [
     {
-      "date": "2026-12-03",
-      "lowest": 4.8,
-      "median": 5.41
+      "date": "2026-12-04",
+      "lowest": 4.64,
+      "median": 5.39
     }
   ]
 }
