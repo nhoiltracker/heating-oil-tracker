@@ -1082,3 +1082,25 @@ date,dealer_id,dealer_name,hq_town,hq_state,oil_price_per_gal,cost_150_gal,propa
 2026-12-31,simard-gas-oil,Simard Gas & Oil,Haverhill,MA,CALL,CALL,,150,(978) 372-0251,https://simardgas.com,GetHomeHeat
 2026-12-31,southern-new-hampshire-energy,Southern New Hampshire Energy (SNH Energy),Londonderry,NH,5.690,853.50,,100,(603) 479-9282,https://www.snhenergy.com,"Direct Website (snhenergy.com), CheapHeatingOil & GetHomeHeat"
 2026-12-31,wicked-warm,Wicked Warm Discount Fuel,Portsmouth,NH,4.040,606.00,,150,(877) 290-7379,https://wickedwarm.com,GetHomeHeat & wickedwarm.com
+2027-01-01,absco-heating,ABSCO Heating & Home Service,Manchester,NH,4.400,660.00,,100,(603) 669-4827,https://www.abscoheating.com,GetHomeHeat (updated 2027-01-01)
+2027-01-01,b-and-h-oil,B & H Oil Company,Salem,NH,3.899,584.85,,150,(603) 893-8882,https://www.bandhoil.com,Direct Website (bandhoil.com)
+2027-01-01,broco-energy,Broco Energy,Hampstead,NH,4.200,630.00,,150,(781) 246-1130,https://www.brocoenergy.com,GetHomeHeat (updated 2027-01-01)
+2027-01-01,buxton-oil,Buxton Oil & Propane,Epping / Exeter,NH,4.299,644.85,3.599,150,(603) 679-5600,https://www.buxtonoil.com,Direct Website (buxtonoil.com); Propane: Direct Website (buxtonoil.com)
+2027-01-01,colonial-county-energy,Colonial Oil / County Energy Products,Chelmsford,MA,3.899,584.85,3.249,150,(978) 256-0151,https://countyenergyproducts.com,Supplemental Public Web Fetch; Propane: Supplemental Public Web Fetch
+2027-01-01,deep-discount-oil,Deep Discount Oil,Manchester,NH,3.980,597.00,,100,(603) 669-4800,https://deepdiscountoil.com,NH Fuel Watch (checked 2026-12-31)
+2027-01-01,discount-energy,Discount Energy,Rochester,NH,4.400,660.00,,100,(603) 335-3007,https://www.discountenergy.org,GetHomeHeat (updated 2027-01-01)
+2027-01-01,fieldings-oil,Fielding's Oil & Propane Co.,Scarborough,ME,4.249,637.35,,150,(207) 883-3194,https://fieldingsoil.com,NH Fuel Watch (checked 2026-12-31)
+2027-01-01,flagship-fuel,Flagship Fuel Co.,Greenland,NH,3.980,597.00,,150,(603) 988-0555,https://flagshipfuelco.com,GetHomeHeat (updated 2027-01-01)
+2027-01-01,fuel-nrg,Fuel NRG,Windham,NH,3.899,584.85,,100,(603) 893-3600,https://fuelnrg.co/,Direct Website (fuelnrg.co)
+2027-01-01,granite-state-oil,Granite State Oil,North Hampton,NH,4.290,643.50,,150,(603) 379-6633,https://granitestateoil.com,Direct Website (granitestateoil.com)
+2027-01-01,haffners,Haffner's Energy,Plaistow / Lawrence,NH/MA,4.100,615.00,,150,(866) 485-4257,https://www.haffners.com,GetHomeHeat (updated 2027-01-01)
+2027-01-01,hebert-fuel-co,Hebert Fuel Co.,Allenstown,NH,4.200,630.00,,150,(603) 485-4744,https://hebertfuel.com,GetHomeHeat (updated 2027-01-01)
+2027-01-01,leos-fuel,Leo's Fuel Service,Plaistow,NH,CALL,CALL,,125,(603) 382-8101,https://leosfuelnh.com/,Call dealer for quote
+2027-01-01,mackenzie-fuels,MacKenzie Fuels,Seabrook,NH,4.099,614.85,,150,(603) 926-6003,https://mackenziefuels.com,Direct Website (mackenziefuels.com)
+2027-01-01,nashua-fuel,Nashua Fuel,Nashua,NH,3.999,599.85,,150,(603) 888-5070,https://www.nashuafuel.com,Direct Website (nashuafuel.com)
+2027-01-01,nibroc-oil,Nibroc Oil,Stratham,NH,3.989,598.35,,150,(603) 772-6532,https://nibrocoil.com,Direct Website (nibrocoil.com)
+2027-01-01,palmer-gas-oil,Palmer Gas & Oil,Atkinson,NH,CALL,CALL,3.843,150,(603) 898-7986,https://palmergas.com,Call dealer for quote; Propane: official NH EIA benchmark
+2027-01-01,shattuck-oil-co,Shattuck Oil Co.,Pepperell,NH/MA,4.099,614.85,,150,(978) 433-6701,https://shattuckoil.com,Direct Website (shattuckoil.com)
+2027-01-01,simard-gas-oil,Simard Gas & Oil,Haverhill,MA,CALL,CALL,,150,(978) 372-0251,https://simardgas.com,Call dealer for quote
+2027-01-01,southern-new-hampshire-energy,Southern New Hampshire Energy (SNH Energy),Londonderry,NH,3.990,598.50,,100,(603) 479-9282,https://www.snhenergy.com,Direct Website (snhenergy.com)
+2027-01-01,wicked-warm,Wicked Warm Discount Fuel,Portsmouth,NH,3.980,597.00,,150,(877) 290-7379,https://wickedwarm.com,GetHomeHeat (updated 2027-01-01)
